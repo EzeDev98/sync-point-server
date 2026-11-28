@@ -5,6 +5,7 @@ import com.sp.syncPoint.feature.pinreset.model.PinResetOtp;
 
 import java.time.LocalDateTime;
 
+/** Common contract for OTP entities used by the reset engine. */
 public interface ResettableOtp {
 
     String getPhoneNumber();

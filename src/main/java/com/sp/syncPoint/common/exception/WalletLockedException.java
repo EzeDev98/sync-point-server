@@ -2,6 +2,7 @@ package com.sp.syncPoint.common.exception;
 
 import lombok.Getter;
 
+/** Thrown when a wallet is locked. */
 @Getter
 public class WalletLockedException extends RuntimeException {
     private final long remainingMinutes;

@@ -29,6 +29,7 @@ import org.springframework.web.client.RestClientResponseException;
 import static com.sp.syncPoint.common.constants.GeneralConstants.MAX_LOGIN_ATTEMPTS;
 import static com.sp.syncPoint.common.constants.GeneralConstants.WALLET_LOCKED_DURATION;
 
+/** Logs users in through internal-auth and applies wallet lockout. */
 @Slf4j
 @Service
 @RequiredArgsConstructor
@@ -128,7 +129,6 @@ public class WalletAuthServiceImpl implements WalletAuthService {
                 return body.getMessage();
             }
         } catch (Exception parseFailure) {
-            // internal-auth's response wasn't parseable — fall back below.
         }
         return "Your account is not verified yet. Please complete verification to continue.";
     }

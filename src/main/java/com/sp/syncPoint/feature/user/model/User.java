@@ -12,6 +12,7 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDateTime;
 
+/** User entity linked to an internal-auth account. */
 @Getter
 @Setter
 @Entity

@@ -10,6 +10,7 @@ import org.springframework.data.repository.query.Param;
 import java.util.List;
 import java.util.Optional;
 
+/** Repository for transactions. */
 public interface TransactionRepository extends JpaRepository<Transaction, Long> {
 
     List<Transaction> findBySenderWalletIdOrReceiverWalletId(String senderWalletId, String receiverWalletId);

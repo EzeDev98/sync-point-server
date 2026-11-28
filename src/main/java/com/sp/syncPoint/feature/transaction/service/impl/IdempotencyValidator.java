@@ -6,6 +6,7 @@ import org.springframework.stereotype.Component;
 
 import java.util.List;
 
+/** Finds transactions that have already been processed. */
 @Component
 public class IdempotencyValidator {
 

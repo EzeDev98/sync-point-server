@@ -6,6 +6,7 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+/** Unit tests for ResetValidator. */
 class ResetValidatorTest {
 
     private final ResetValidator validator = new ResetValidator();

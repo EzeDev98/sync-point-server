@@ -33,6 +33,7 @@ import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.ArgumentMatchers.anyList;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.*;
+/** Unit tests for TransactionSyncServiceImpl. */
 @ExtendWith(MockitoExtension.class)
 class TransactionSyncServiceImplTest {
 
@@ -76,7 +77,7 @@ class TransactionSyncServiceImplTest {
         senderWallet.setWalletId("WM-SENDER");
         senderWallet.setPhoneNumber("08010000001");
         senderWallet.setMirrorBalance(new BigDecimal("5000.00"));
-        senderWallet.setSigningPublicKey("SENDER-PUBLIC-KEY"); // verifier is mocked; value is irrelevant
+        senderWallet.setSigningPublicKey("SENDER-PUBLIC-KEY");
         senderWallet.setUser(senderUser);
 
         receiverWallet = new Wallet();

@@ -7,6 +7,7 @@ import lombok.Setter;
 
 import java.util.Map;
 
+/** Result of an internal-auth tenant wipe. */
 @Getter
 @Setter
 @NoArgsConstructor

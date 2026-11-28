@@ -10,6 +10,7 @@ import java.time.Instant;
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+/** Unit tests for TransactionValidator. */
 class TransactionValidatorTest {
 
     private final TransactionValidator validator = new TransactionValidator();

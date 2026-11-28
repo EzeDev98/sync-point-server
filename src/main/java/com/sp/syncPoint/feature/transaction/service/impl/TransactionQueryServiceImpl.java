@@ -26,6 +26,7 @@ import java.time.LocalDateTime;
 import java.util.Collections;
 import java.util.List;
 
+/** Reads transactions and balances for the current user. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

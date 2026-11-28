@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Response carrying the short-lived reset token issued after OTP verification. */
 @Getter
 @Setter
 @AllArgsConstructor

@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** OTP verification result returned by internal-auth. */
 @Getter
 @Setter
 @AllArgsConstructor

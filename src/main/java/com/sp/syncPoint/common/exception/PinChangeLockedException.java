@@ -2,6 +2,7 @@ package com.sp.syncPoint.common.exception;
 
 import lombok.Getter;
 
+/** Thrown when PIN changes are locked after too many attempts. */
 @Getter
 public class PinChangeLockedException extends RuntimeException {
     private final long remainingMinutes;

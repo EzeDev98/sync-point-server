@@ -7,6 +7,7 @@ import com.sp.syncPoint.client.dto.request.VerifyOtpRequest;
 import com.sp.syncPoint.client.dto.response.PasswordResetResponse;
 import com.sp.syncPoint.client.dto.response.VerifyOtpResponse;
 
+/** Operations for the password reset flow. */
 public interface PasswordResetService {
 
     PasswordResetResponse requestOtp(PasswordResetRequest request);

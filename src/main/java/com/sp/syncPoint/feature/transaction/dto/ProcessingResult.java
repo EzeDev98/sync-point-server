@@ -8,6 +8,7 @@ import lombok.Getter;
 import java.util.Collections;
 import java.util.List;
 
+/** Outcome of processing a single synced transfer. */
 @Getter
 public class ProcessingResult {
 

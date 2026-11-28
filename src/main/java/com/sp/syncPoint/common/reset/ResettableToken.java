@@ -3,6 +3,7 @@ package com.sp.syncPoint.common.reset;
 import com.sp.syncPoint.feature.pinreset.model.PinResetToken;
 import java.time.LocalDateTime;
 
+/** Common contract for token entities used by the reset engine. */
 public interface ResettableToken {
 
     String getTokenHash();

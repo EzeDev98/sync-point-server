@@ -26,6 +26,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+/** Unit tests for OtpResetEngine. */
 @ExtendWith(MockitoExtension.class)
 class OtpResetEngineTest {
 
@@ -64,7 +65,7 @@ class OtpResetEngineTest {
     @Test
     void rejectIfCoolingDown_remainingSecondsFlooredToOne() {
         when(cooldownBucket.isExists()).thenReturn(true);
-        when(cooldownBucket.remainTimeToLive()).thenReturn(200L); // < 1000ms → 0s raw
+        when(cooldownBucket.remainTimeToLive()).thenReturn(200L);
 
         assertThatThrownBy(() -> engine.rejectIfCoolingDown(cooldownBucket))
                 .isInstanceOf(OtpResendCooldownException.class)
@@ -154,13 +155,13 @@ class OtpResetEngineTest {
                 .isInstanceOf(OtpInvalidException.class);
 
         assertThat(otp.getAttemptCount()).isEqualTo(1);
-        assertThat(otp.getStatus()).isEqualTo(PasswordResetStatus.ACTIVE); // not yet exhausted
+        assertThat(otp.getStatus()).isEqualTo(PasswordResetStatus.ACTIVE);
         verify(save).accept(otp);
     }
 
     @Test
     void verify_wrongCodeExhaustsAttempts_invalidatesAndThrowsMaxAttempts() {
-        PinResetOtp otp = otp(2, 3, LocalDateTime.now().plusMinutes(5)); // one more failure exhausts
+        PinResetOtp otp = otp(2, 3, LocalDateTime.now().plusMinutes(5));
         @SuppressWarnings("unchecked")
         Consumer<PinResetOtp> save = mock(Consumer.class);
         when(otpService.matchesOtp("000000", "hashed-otp")).thenReturn(false);

@@ -17,6 +17,7 @@ import static com.sp.syncPoint.feature.transaction.enums.EntryType.CREDIT;
 import static com.sp.syncPoint.feature.transaction.enums.TransactionStatus.COMPLETED;
 import static com.sp.syncPoint.feature.transaction.enums.TransactionType.WALLET_CAPITALIZATION;
 
+/** Builds new wallets, opening transactions and funding records. */
 @Component
 @RequiredArgsConstructor
 public class WalletFactory {

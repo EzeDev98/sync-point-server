@@ -13,6 +13,7 @@ import org.springframework.stereotype.Component;
 
 import java.util.Set;
 
+/** Validates wallet PIN rules. */
 @Slf4j
 @Component
 public class PinValidator {

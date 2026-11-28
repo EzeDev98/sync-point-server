@@ -19,6 +19,7 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+/** Endpoint internal-auth calls to end a user's sessions. */
 @Slf4j
 @RestController
 @RequestMapping("${app.title}")

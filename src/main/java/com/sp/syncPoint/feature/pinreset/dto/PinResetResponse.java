@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Response for PIN reset requests. */
 @Getter
 @Setter
 @AllArgsConstructor

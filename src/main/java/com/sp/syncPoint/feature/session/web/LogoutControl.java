@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+/** Endpoint for logging out. */
 @AllArgsConstructor
 @RestController
 @RequestMapping("${app.title}/logout")

@@ -39,6 +39,7 @@ import static com.sp.syncPoint.feature.transaction.enums.EntryType.CREDIT;
 import static com.sp.syncPoint.feature.transaction.enums.EntryType.DEBIT;
 import static java.math.BigDecimal.ZERO;
 
+/** Validates, verifies and applies batches of offline transfers. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

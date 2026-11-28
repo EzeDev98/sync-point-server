@@ -9,6 +9,7 @@ import lombok.Setter;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+/** Record of funds credited to a wallet. */
 @Entity
 @Getter
 @Setter

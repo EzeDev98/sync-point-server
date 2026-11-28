@@ -7,6 +7,7 @@ import com.sp.syncPoint.client.service.InternalAuthClient;
 import com.sp.syncPoint.feature.auth.service.AuthService;
 import org.springframework.stereotype.Component;
 
+/** Refreshes access tokens through internal-auth. */
 @Component
 public class AuthServiceImpl implements AuthService {
 

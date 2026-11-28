@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Request asking internal-auth to wipe SyncPoint's tenant data. */
 @Getter
 @Setter
 @NoArgsConstructor

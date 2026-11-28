@@ -13,6 +13,7 @@ import java.security.spec.X509EncodedKeySpec;
 import java.time.Instant;
 import java.util.Base64;
 
+/** Verifies ECDSA P-256 signatures on offline transfers. */
 @Slf4j
 @Component
 public class TransferSignatureVerifier {

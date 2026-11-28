@@ -20,6 +20,7 @@ import java.io.IOException;
 import java.util.Map;
 import java.util.Optional;
 
+/** Rejects requests from users who no longer have an active session. */
 @Slf4j
 public class ActiveSessionFilter extends OncePerRequestFilter {
 

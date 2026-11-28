@@ -5,6 +5,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;
 
+/** Repository for users. */
 public interface UserRepository extends JpaRepository<User, Long> {
     Optional<User> findByPhoneNumberOrEmailOrUsername(String phoneNumber, String email, String username);
     Optional<User> findByPhoneNumber(String phoneNumber);

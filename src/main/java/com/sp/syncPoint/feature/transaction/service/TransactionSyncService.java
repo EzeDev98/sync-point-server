@@ -5,6 +5,7 @@ import com.sp.syncPoint.common.response.BaseResponse;
 
 import java.util.List;
 
+/** Operations for syncing offline transfers. */
 public interface TransactionSyncService {
     BaseResponse syncTransactions(List<SyncTransactionRequest> requests);
 }

@@ -10,6 +10,7 @@ import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.stereotype.Component;
 
+/** Resolves the signed-in user and checks resource ownership. */
 @Component
 @RequiredArgsConstructor
 public class CurrentUserService {

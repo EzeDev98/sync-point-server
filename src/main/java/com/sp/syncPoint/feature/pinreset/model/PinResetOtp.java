@@ -11,6 +11,7 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDateTime;
 
+/** OTP issued for a PIN reset request. */
 @Getter
 @Setter
 @NoArgsConstructor

@@ -10,6 +10,7 @@ import lombok.AllArgsConstructor;
 import java.math.BigDecimal;
 import java.time.Instant;
 
+/** One offline transfer sent for syncing. */
 @Getter
 @Setter
 @NoArgsConstructor

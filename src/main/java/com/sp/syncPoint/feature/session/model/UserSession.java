@@ -8,6 +8,7 @@ import lombok.Setter;
 
 import java.time.LocalDateTime;
 
+/** User session entity. */
 @Getter
 @Setter
 @NoArgsConstructor

@@ -31,6 +31,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.PIN_RESET_COOLDOWN_KEY_PREFIX;
 
+/** Runs the OTP-based wallet PIN reset flow. */
 @Service
 public class PinResetServiceImpl implements PinResetService {
 

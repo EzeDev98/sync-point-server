@@ -33,6 +33,7 @@ import static org.mockito.Mockito.spy;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+/** Unit tests for WalletPinServiceImpl. */
 @ExtendWith(MockitoExtension.class)
 class WalletPinServiceImplTest {
 
@@ -195,8 +196,8 @@ class WalletPinServiceImplTest {
         wallet.setPin("hashed-1111");
 
         when(walletRepository.findByPhoneNumberWithLock("08010000001")).thenReturn(Optional.of(wallet));
-        when(passwordEncoder.matches("1111", "hashed-1111")).thenReturn(true); // old-pin check
-        when(passwordEncoder.matches("7358", "hashed-1111")).thenReturn(true); // same-as-old check
+        when(passwordEncoder.matches("1111", "hashed-1111")).thenReturn(true);
+        when(passwordEncoder.matches("7358", "hashed-1111")).thenReturn(true);
         BaseResponse errorResponse = new BaseResponse();
         when(responseService.createErrorResponse(any(), eq("New PIN cannot be the same as old PIN"), anyInt()))
                 .thenReturn(errorResponse);

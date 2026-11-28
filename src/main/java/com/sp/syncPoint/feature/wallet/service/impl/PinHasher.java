@@ -5,6 +5,7 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
 
+/** Hashes and checks wallet PINs. */
 @Component
 @RequiredArgsConstructor
 public class PinHasher {

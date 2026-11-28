@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
+/** Acquires and releases per-wallet Redis locks. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

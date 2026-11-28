@@ -14,6 +14,7 @@ import java.math.BigDecimal;
 import java.time.Instant;
 import java.time.LocalDateTime;
 
+/** Transaction ledger entry entity. */
 @Getter
 @Setter
 @AllArgsConstructor

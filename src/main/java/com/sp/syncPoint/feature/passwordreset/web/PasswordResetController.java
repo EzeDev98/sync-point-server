@@ -19,6 +19,7 @@ import java.time.Duration;
 import static com.sp.syncPoint.common.constants.GeneralConstants.MAX_RESET_PASSWORD_REQUEST;
 import static com.sp.syncPoint.common.constants.GeneralConstants.RESET_PASSWORD_RATE_LIMIT_DURATION;
 
+/** Endpoints for resetting a password by phone OTP. */
 @RestController
 @RequestMapping("${app.title}/password-reset")
 @Tag(name = "Password Reset API", description = "Phone-number OTP based password reset flow")

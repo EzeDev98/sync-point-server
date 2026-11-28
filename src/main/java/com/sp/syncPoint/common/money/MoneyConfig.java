@@ -3,6 +3,7 @@ package com.sp.syncPoint.common.money;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 
+/** Precision, scale and rounding rules for monetary values. */
 public class MoneyConfig {
 
     public static final int MONETARY_PRECISION = 15;

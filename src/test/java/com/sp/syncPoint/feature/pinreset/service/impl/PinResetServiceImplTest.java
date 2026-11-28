@@ -41,6 +41,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+/** Unit tests for PinResetServiceImpl. */
 @ExtendWith(MockitoExtension.class)
 class PinResetServiceImplTest {
 
@@ -85,8 +86,6 @@ class PinResetServiceImplTest {
         wallet.setPhoneNumber("08010000001");
         return wallet;
     }
-
-    // ── requestOtp ─────────────────────────────────────────────────
 
     @Test
     void requestOtp_walletNotFound_throwsBeforeCheckingCooldown() {

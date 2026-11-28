@@ -11,6 +11,7 @@ import java.security.MessageDigest;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.REQUIRED_CONFIRMATION;
 
+/** Validates the secret and confirmation required for a data wipe. */
 @Slf4j
 @Component
 public class ResetAuthorizer {

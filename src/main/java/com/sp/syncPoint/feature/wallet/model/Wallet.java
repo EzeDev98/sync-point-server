@@ -15,6 +15,7 @@ import java.time.LocalDateTime;
 import static com.sp.syncPoint.common.constants.GeneralConstants.OFFLINE_LIMIT;
 import static com.sp.syncPoint.common.constants.GeneralConstants.ZERO;
 
+/** User wallet entity with balances, limits and lock state. */
 @Getter
 @Setter
 @AllArgsConstructor

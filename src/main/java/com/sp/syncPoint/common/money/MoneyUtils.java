@@ -9,6 +9,7 @@ import static com.sp.syncPoint.common.money.MoneyConfig.MONETARY_ROUNDING;
 import static com.sp.syncPoint.common.money.MoneyConfig.MONETARY_SCALE;
 import static java.math.BigDecimal.ZERO;
 
+/** Helpers for normalising and comparing monetary amounts. */
 @Component
 public class MoneyUtils {
 

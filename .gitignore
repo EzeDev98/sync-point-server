@@ -1,16 +1,12 @@
-# Local properties
 application.properties
 application-dev.properties
 application-prod.properties
 
-# Maven
 target/
 *.class
 
-# IntelliJ
 .idea/
 *.iml
 
-# OS
 .DS_Store.env
 .env

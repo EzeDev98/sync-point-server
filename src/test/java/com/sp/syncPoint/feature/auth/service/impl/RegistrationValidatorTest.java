@@ -8,6 +8,7 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+/** Unit tests for RegistrationValidator. */
 class RegistrationValidatorTest {
 
     private final RegistrationValidator validator = new RegistrationValidator();

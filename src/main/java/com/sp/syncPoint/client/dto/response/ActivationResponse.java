@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Internal-auth response for activation and phone verification. */
 @Getter
 @Setter
 @NoArgsConstructor

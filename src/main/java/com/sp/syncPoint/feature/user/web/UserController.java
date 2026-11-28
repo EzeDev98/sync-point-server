@@ -8,6 +8,7 @@ import lombok.AllArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+/** Endpoint for registering users. */
 @AllArgsConstructor
 @RestController
 @RequestMapping("${app.title}")

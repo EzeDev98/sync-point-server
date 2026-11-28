@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 
+/** Validates the shared secret on session invalidation calls. */
 @Slf4j
 @Component
 public class SessionInvalidateAuthorizer {

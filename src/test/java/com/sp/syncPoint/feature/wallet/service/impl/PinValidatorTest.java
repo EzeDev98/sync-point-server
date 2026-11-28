@@ -10,6 +10,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatCode;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+/** Unit tests for PinValidator. */
 class PinValidatorTest {
 
     private final PinValidator validator = new PinValidator();
@@ -106,11 +107,11 @@ class PinValidatorTest {
 
     @Test
     void isNotValidFormat_malformed_returnsTrue() {
-        assertThat(validator.isNotValidFormat("123")).isTrue();    // too short
-        assertThat(validator.isNotValidFormat("12345")).isTrue();  // too long
-        assertThat(validator.isNotValidFormat("abcd")).isTrue();   // non-digit
-        assertThat(validator.isNotValidFormat("12a4")).isTrue();   // mixed
-        assertThat(validator.isNotValidFormat("12 4")).isTrue();   // whitespace
+        assertThat(validator.isNotValidFormat("123")).isTrue();
+        assertThat(validator.isNotValidFormat("12345")).isTrue();
+        assertThat(validator.isNotValidFormat("abcd")).isTrue();
+        assertThat(validator.isNotValidFormat("12a4")).isTrue();
+        assertThat(validator.isNotValidFormat("12 4")).isTrue();
     }
 
     @Test
@@ -120,12 +121,12 @@ class PinValidatorTest {
 
     @Test
     void isWeak_guessablePins_returnTrue() {
-        assertThat(validator.isWeak("1234")).isTrue();  // common
-        assertThat(validator.isWeak("1111")).isTrue();  // all-same
-        assertThat(validator.isWeak("0000")).isTrue();  // all-same / common
-        assertThat(validator.isWeak("4321")).isTrue();  // descending sequence
-        assertThat(validator.isWeak("1212")).isTrue();  // repeated two-digit pattern
-        assertThat(validator.isWeak("1313")).isTrue();  // repeated two-digit pattern
+        assertThat(validator.isWeak("1234")).isTrue();
+        assertThat(validator.isWeak("1111")).isTrue();
+        assertThat(validator.isWeak("0000")).isTrue();
+        assertThat(validator.isWeak("4321")).isTrue();
+        assertThat(validator.isWeak("1212")).isTrue();
+        assertThat(validator.isWeak("1313")).isTrue();
     }
 
     @Test

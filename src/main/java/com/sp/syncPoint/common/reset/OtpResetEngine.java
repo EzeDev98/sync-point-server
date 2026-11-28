@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.Optional;
 import java.util.function.Consumer;
 
+/** Shared OTP-then-token workflow used by the password and PIN reset flows. */
 @Component
 @RequiredArgsConstructor
 public class OtpResetEngine {

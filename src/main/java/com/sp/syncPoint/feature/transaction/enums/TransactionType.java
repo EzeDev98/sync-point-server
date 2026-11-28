@@ -1,5 +1,6 @@
 package com.sp.syncPoint.feature.transaction.enums;
 
+/** Kinds of transaction recorded by SyncPoint. */
 public enum TransactionType {
     P2P_TRANSFER,
     WITHDRAWAL,

@@ -16,6 +16,7 @@ import java.util.Map;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.REQUEST_TIMEOUT;
 
+/** OTP delivery implementation that sends SMS through the Contiguity API. */
 @Service
 @ConditionalOnProperty(prefix = "app.otp", name = "provider", havingValue = "contiguity")
 public class ContiguityOtpDeliveryService implements OtpDeliveryService {

@@ -33,6 +33,7 @@ import java.util.Optional;
 import static com.sp.syncPoint.common.constants.GeneralConstants.DATE_FORMAT;
 
 
+/** Registers users through internal-auth and creates their local record. */
 @Service
 @Slf4j
 @RequiredArgsConstructor

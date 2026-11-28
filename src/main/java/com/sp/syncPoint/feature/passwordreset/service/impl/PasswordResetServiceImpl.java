@@ -14,6 +14,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
+/** Runs the password reset flow through internal-auth. */
 @RequiredArgsConstructor
 @Service
 public class PasswordResetServiceImpl implements PasswordResetService {

@@ -18,6 +18,7 @@ import java.security.spec.X509EncodedKeySpec;
 import java.time.LocalDateTime;
 import java.util.Base64;
 
+/** Stores the wallet's public key for offline transfer signatures. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

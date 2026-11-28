@@ -8,6 +8,7 @@ import lombok.Setter;
 
 import java.math.BigDecimal;
 
+/** Response for login and token refresh. */
 @Getter
 @Setter
 @AllArgsConstructor

@@ -9,6 +9,7 @@ import java.math.BigDecimal;
 import java.time.Instant;
 import java.time.LocalDateTime;
 
+/** Transaction details returned to the client. */
 @Getter
 @Setter
 @AllArgsConstructor

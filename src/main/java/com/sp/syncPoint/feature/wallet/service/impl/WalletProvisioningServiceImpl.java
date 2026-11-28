@@ -29,6 +29,7 @@ import java.util.Optional;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.*;
 
+/** Creates a wallet for a new user and funds it from the system wallet. */
 @Service
 @RequiredArgsConstructor
 public class WalletProvisioningServiceImpl implements WalletProvisioningService {

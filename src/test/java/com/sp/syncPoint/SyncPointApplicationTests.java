@@ -8,6 +8,7 @@ import org.springframework.security.oauth2.jwt.JwtDecoder;
 import org.springframework.test.context.ActiveProfiles;
 
 
+/** Verifies the application context starts. */
 @SpringBootTest
 @ActiveProfiles("test")
 @MockBean({JwtDecoder.class, RedissonClient.class})

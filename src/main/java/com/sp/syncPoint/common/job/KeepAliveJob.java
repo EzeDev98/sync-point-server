@@ -15,6 +15,7 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.time.Duration;
 
+/** Scheduled job that pings the service's own public URL to keep the instance awake. */
 @Slf4j
 @Component
 public class KeepAliveJob {

@@ -7,6 +7,7 @@ import com.sp.syncPoint.feature.pinreset.dto.CompletePinResetRequest;
 import com.sp.syncPoint.feature.pinreset.dto.PinResetRequestDto;
 import com.sp.syncPoint.feature.pinreset.dto.PinResetResponse;
 
+/** Operations for the PIN reset flow. */
 public interface PinResetService {
 
     PinResetResponse requestOtp(PinResetRequestDto request);

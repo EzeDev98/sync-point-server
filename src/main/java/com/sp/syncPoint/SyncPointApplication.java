@@ -5,6 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.retry.annotation.EnableRetry;
 import org.springframework.scheduling.annotation.EnableScheduling;
 
+/** Spring Boot entry point for the SyncPoint server. */
 @SpringBootApplication
 @EnableRetry
 @EnableScheduling

@@ -9,6 +9,7 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.Optional;
 
+/** Repository for wallets. */
 public interface WalletRepository extends JpaRepository<Wallet, Long> {
 
     Optional<Wallet> findByWalletId(String walletId);

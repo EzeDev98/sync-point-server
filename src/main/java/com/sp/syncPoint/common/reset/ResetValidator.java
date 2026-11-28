@@ -3,6 +3,7 @@ package com.sp.syncPoint.common.reset;
 import com.sp.syncPoint.common.exception.BadRequestException;
 import org.springframework.stereotype.Component;
 
+/** Validates input for the OTP-based reset flows. */
 @Component
 public class ResetValidator {
 

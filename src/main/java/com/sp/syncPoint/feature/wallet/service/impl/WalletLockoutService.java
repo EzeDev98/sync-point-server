@@ -13,6 +13,7 @@ import java.time.LocalDateTime;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.*;
 
+/** Tracks failed attempts and locks wallets. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

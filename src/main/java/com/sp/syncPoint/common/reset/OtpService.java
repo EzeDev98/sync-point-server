@@ -12,6 +12,7 @@ import java.util.Base64;
 import static com.sp.syncPoint.common.constants.GeneralConstants.RESET_TOKEN_BYTES;
 import static com.sp.syncPoint.common.constants.GeneralConstants.SECURE_RANDOM;
 
+/** Generates and hashes OTPs and reset tokens. */
 @Component
 public class OtpService {
 

@@ -14,6 +14,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+/** Builds sync responses from processed, failed and replayed transfers. */
 @Component
 @RequiredArgsConstructor
 public class TransactionResponseAssembler {

@@ -10,6 +10,7 @@ import java.util.UUID;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.*;
 
+/** Generates wallet ids, sync ids and transaction references. */
 @Component
 @RequiredArgsConstructor
 public class UniqueValueGeneratorService {

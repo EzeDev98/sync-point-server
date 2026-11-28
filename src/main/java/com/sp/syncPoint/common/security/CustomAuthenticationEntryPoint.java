@@ -1,4 +1,3 @@
-
 package com.sp.syncPoint.common.security;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
@@ -15,6 +14,7 @@ import org.springframework.stereotype.Component;
 
 import java.io.IOException;
 
+/** Returns a JSON response when authentication is missing or invalid. */
 @Slf4j
 @Component
 public class CustomAuthenticationEntryPoint implements AuthenticationEntryPoint {

@@ -29,6 +29,7 @@ import static org.mockito.Mockito.never;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+/** Unit tests for WalletProvisioningServiceImpl. */
 @ExtendWith(MockitoExtension.class)
 class WalletProvisioningServiceImplTest {
 

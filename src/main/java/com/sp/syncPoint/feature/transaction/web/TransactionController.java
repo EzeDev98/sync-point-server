@@ -19,6 +19,7 @@ import org.springframework.web.bind.annotation.*;
 import java.math.BigDecimal;
 import java.util.List;
 
+/** Endpoints for syncing transfers, reading transactions and moving funds. */
 @AllArgsConstructor
 @RestController
 @RequestMapping("${app.title}")

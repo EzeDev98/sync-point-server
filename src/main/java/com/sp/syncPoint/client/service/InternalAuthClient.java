@@ -24,6 +24,7 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;
 
+/** HTTP client for internal-auth-server. */
 @Component
 public class InternalAuthClient {
 

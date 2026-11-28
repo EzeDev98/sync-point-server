@@ -19,6 +19,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+/** Deletes all SyncPoint data and asks internal-auth to wipe the tenant. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

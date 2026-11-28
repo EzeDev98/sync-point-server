@@ -21,6 +21,7 @@ import static com.sp.syncPoint.feature.transaction.enums.EntryType.CREDIT;
 import static com.sp.syncPoint.feature.transaction.enums.TransactionStatus.COMPLETED;
 import static com.sp.syncPoint.feature.transaction.enums.TransactionType.SYSTEM_CAPITALIZATION;
 
+/** Creates the system wallet at startup if it does not exist. */
 @Component
 @RequiredArgsConstructor
 public class SystemWalletInitializer {
@@ -62,8 +63,3 @@ public class SystemWalletInitializer {
         systemWalletRepo.save(systemWallet);
     }
 }
-
-
-
-
-

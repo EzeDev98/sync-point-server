@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.security.SecureRandom;
 import java.time.Duration;
 
+/** Application-wide constants for roles, limits and lockout rules. */
 public class GeneralConstants {
 
     public static final String OFFLINE_PAYMENT_APP_ACCESS_ROLE = "offline_pay_base_access_role";

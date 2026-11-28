@@ -5,6 +5,7 @@ import lombok.Setter;
 
 import java.util.Map;
 
+/** Generic response holder with status code, description, data and errors. */
 @Setter
 @Getter
 public class BaseResponse {

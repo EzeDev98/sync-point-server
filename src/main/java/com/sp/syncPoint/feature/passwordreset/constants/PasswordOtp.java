@@ -3,6 +3,7 @@ package com.sp.syncPoint.feature.passwordreset.constants;
 import lombok.Getter;
 import lombok.Setter;
 
+/** OTP settings for the password reset flow. */
 @Getter
 @Setter
 public class PasswordOtp {

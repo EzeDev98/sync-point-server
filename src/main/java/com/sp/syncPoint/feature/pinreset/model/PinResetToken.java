@@ -10,6 +10,7 @@ import org.hibernate.annotations.CreationTimestamp;
 
 import java.time.LocalDateTime;
 
+/** Single-use token issued after a PIN reset OTP is verified. */
 @Getter
 @Setter
 @NoArgsConstructor

@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Registration response returned by internal-auth. */
 @Getter
 @Setter
 @NoArgsConstructor

@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Password reset request sent to internal-auth. */
 @Getter
 @Setter
 @NoArgsConstructor

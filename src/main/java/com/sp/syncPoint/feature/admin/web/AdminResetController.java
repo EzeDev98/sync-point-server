@@ -18,6 +18,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
+/** Endpoint for wiping all data in test environments. */
 @Slf4j
 @RestController
 @RequestMapping("${app.title}")

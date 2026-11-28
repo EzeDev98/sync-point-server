@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import java.util.Map;
 import java.util.UUID;
 
+/** Maps application exceptions to consistent API error responses. */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

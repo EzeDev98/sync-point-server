@@ -14,6 +14,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestClientResponseException;
 
+/** Verifies phone numbers through internal-auth. */
 @Service
 @Slf4j
 @RequiredArgsConstructor
@@ -49,9 +50,6 @@ public class PhoneVerificationServiceImpl implements PhoneVerificationService {
                 message = body.getMessage();
             }
         } catch (Exception parseFailure) {
-            // internal-auth's response wasn't parseable as InternalAuthApiResponse
-            // (e.g. a raw Spring error body from a proxy/timeout) - fall back to
-            // the raw status text above rather than losing the error entirely.
         }
 
         if (ex.getStatusCode().value() == 429) {

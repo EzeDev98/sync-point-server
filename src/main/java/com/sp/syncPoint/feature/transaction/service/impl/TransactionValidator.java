@@ -9,6 +9,7 @@ import static com.sp.syncPoint.common.constants.GeneralConstants.CURRENCY;
 import static com.sp.syncPoint.common.constants.GeneralConstants.MAX_TRANSACTION_AMOUNT;
 import static java.math.BigDecimal.ZERO;
 
+/** Validates transfer requests and transfer rules. */
 @Component
 public class TransactionValidator {
 

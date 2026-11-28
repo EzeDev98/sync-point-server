@@ -7,6 +7,7 @@ import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;
 
+/** Default implementation of EntityUtilityService. */
 @RequiredArgsConstructor
 @Component
 public class EntityUtilityServiceImpl implements EntityUtilityService {

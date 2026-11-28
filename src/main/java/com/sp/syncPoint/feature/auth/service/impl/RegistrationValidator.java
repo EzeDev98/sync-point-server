@@ -4,6 +4,7 @@ import com.sp.syncPoint.feature.auth.dto.request.RegistrationRequest;
 import com.sp.syncPoint.common.exception.RegistrationException;
 import org.springframework.stereotype.Component;
 
+/** Validates registration input. */
 @Component
 public class RegistrationValidator {
 

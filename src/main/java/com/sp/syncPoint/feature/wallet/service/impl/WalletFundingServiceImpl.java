@@ -33,6 +33,7 @@ import static com.sp.syncPoint.feature.transaction.enums.TransactionType.OFFLINE
 import static com.sp.syncPoint.feature.transaction.enums.TransactionType.ONLINE_WALLET_FUNDING;
 import static java.math.BigDecimal.ZERO;
 
+/** Moves funds between the online and offline wallet idempotently. */
 @Service
 @RequiredArgsConstructor
 public class WalletFundingServiceImpl implements WalletFundingService {

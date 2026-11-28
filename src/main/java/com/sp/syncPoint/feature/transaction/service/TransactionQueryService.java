@@ -6,6 +6,7 @@ import com.sp.syncPoint.feature.transaction.dto.TransactionResponse;
 import java.math.BigDecimal;
 import java.util.List;
 
+/** Read operations for transactions. */
 public interface TransactionQueryService {
 
     List<TransactionResponse> getAllTransactions();

@@ -28,6 +28,7 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
 import java.util.List;
 
+/** Configures the security filter chain, JWT validation and CORS. */
 @Slf4j
 @Configuration
 @EnableWebSecurity

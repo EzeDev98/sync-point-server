@@ -27,6 +27,7 @@ import java.time.Duration;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.*;
 
+/** Endpoints for wallet login, PIN management and signing keys. */
 @RestController
 @RequestMapping("${app.title}")
 @Tag(name = "Wallet API", description = "Resource for managing wallets")

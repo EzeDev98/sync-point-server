@@ -12,6 +12,7 @@ import java.util.stream.Collectors;
 import static com.sp.syncPoint.common.constants.GeneralConstants.ADMIN_ROLE;
 import static com.sp.syncPoint.common.constants.GeneralConstants.OFFLINE_PAYMENT_APP_ACCESS_ROLE;
 
+/** Role checks used in method-level security expressions. */
 @Component("rolesEvaluator")
 public class RolesEvaluator {
 

@@ -8,6 +8,7 @@ import org.springframework.data.jpa.repository.Query;
 
 import java.util.Optional;
 
+/** Repository for the system wallet. */
 public interface SystemWalletRepository extends JpaRepository<SystemWallet, Long> {
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("SELECT systemWallet FROM SystemWallet systemWallet WHERE systemWallet.id = :id")

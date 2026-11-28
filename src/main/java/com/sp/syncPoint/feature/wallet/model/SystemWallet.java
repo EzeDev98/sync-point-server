@@ -9,6 +9,7 @@ import lombok.Setter;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
+/** System wallet entity that funds new wallets. */
 @Getter
 @Setter
 @NoArgsConstructor

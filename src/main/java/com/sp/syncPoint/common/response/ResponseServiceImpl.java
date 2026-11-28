@@ -3,6 +3,7 @@ package com.sp.syncPoint.common.response;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.stereotype.Component;
 
+/** Default implementation of ResponseService. */
 @Component
 public class ResponseServiceImpl implements ResponseService {
 

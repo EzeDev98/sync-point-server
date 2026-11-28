@@ -13,6 +13,7 @@ import jakarta.transaction.Transactional;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
+/** Logs users out locally and through internal-auth. */
 @Slf4j
 @Service
 public class LogoutServiceImpl implements LogoutService {

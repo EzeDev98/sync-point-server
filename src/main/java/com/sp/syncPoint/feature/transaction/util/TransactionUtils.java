@@ -13,6 +13,7 @@ import java.time.LocalDateTime;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.CURRENCY;
 
+/** Builds transaction entities. */
 @Component
 public class TransactionUtils {
 

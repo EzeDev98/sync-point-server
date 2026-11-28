@@ -35,6 +35,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
+/** Unit tests for WalletFundingServiceImpl. */
 @ExtendWith(MockitoExtension.class)
 class WalletFundingServiceImplTest {
 

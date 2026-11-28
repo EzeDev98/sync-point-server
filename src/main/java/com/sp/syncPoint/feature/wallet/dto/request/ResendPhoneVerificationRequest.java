@@ -5,6 +5,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+/** Request body for resending a phone verification OTP. */
 @Getter
 @Setter
 @NoArgsConstructor

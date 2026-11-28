@@ -21,6 +21,7 @@ import java.time.LocalDateTime;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.MAX_PIN_CHANGE_ATTEMPTS;
 
+/** Sets, changes and verifies wallet PINs. */
 @Slf4j
 @Service
 @RequiredArgsConstructor

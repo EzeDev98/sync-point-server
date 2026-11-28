@@ -19,6 +19,7 @@ import java.time.Duration;
 import static com.sp.syncPoint.common.constants.GeneralConstants.MAX_RESET_PIN_REQUEST;
 import static com.sp.syncPoint.common.constants.GeneralConstants.RESET_PIN_RATE_LIMIT_DURATION;
 
+/** Endpoints for resetting a wallet PIN by phone OTP. */
 @RestController
 @RequestMapping("${app.title}/pin-reset")
 @Tag(name = "Pin Reset API", description = "Phone-number OTP based wallet PIN reset flow")

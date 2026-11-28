@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.stream.Collectors;
 
+/** Converts role claims on internal-auth JWTs into Spring Security authorities. */
 @Slf4j
 @Component
 public class InternalAuthJwtRolesConverter implements Converter<Jwt, Collection<GrantedAuthority>> {

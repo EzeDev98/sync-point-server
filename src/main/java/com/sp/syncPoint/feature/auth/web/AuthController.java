@@ -15,6 +15,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.Map;
 
+/** Endpoint for refreshing access tokens. */
 @RestController
 @RequestMapping("${app.title}")
 @Tag(name = "Auth API", description = "Resource for Internal Auth & Token validation and generation")

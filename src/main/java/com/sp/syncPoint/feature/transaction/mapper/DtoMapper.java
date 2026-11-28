@@ -12,6 +12,7 @@ import java.time.Instant;
 import java.util.List;
 import java.util.stream.Collectors;
 
+/** Maps transactions to response objects. */
 @Component
 public class DtoMapper {
 

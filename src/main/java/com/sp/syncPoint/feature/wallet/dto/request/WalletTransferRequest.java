@@ -7,6 +7,7 @@ import lombok.Setter;
 
 import java.math.BigDecimal;
 
+/** Request body for moving funds between the online and offline wallet. */
 @Getter
 @Setter
 @AllArgsConstructor

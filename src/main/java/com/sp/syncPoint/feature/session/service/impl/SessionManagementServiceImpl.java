@@ -17,6 +17,7 @@ import java.time.LocalDateTime;
 
 import static com.sp.syncPoint.common.constants.GeneralConstants.*;
 
+/** Creates and invalidates user sessions. */
 @Slf4j
 @Service
 public class SessionManagementServiceImpl implements SessionManagementService {

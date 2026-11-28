@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+/** Endpoints for verifying a phone number. */
 @RestController
 @RequestMapping("${app.title}/phone-number")
 @Tag(name = "Registration Verification API", description = "Resource for registration verifications using phone number")
