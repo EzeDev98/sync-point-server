@@ -41,7 +41,7 @@
 
 SyncPoint lets two people pay each other when neither has a working internet connection. The client app moves money from the user's online balance into an offline wallet, signs each offline transfer on the device, and queues it. When the device is back online it pushes the queue here.
 
-This server owns the ledger. It checks every synced transfer's signature, rejects anything it has already seen, locks both wallets, and writes a matching debit and credit. Identity, sign-in and password reset are delegated to [internal-auth-server](https://github.com/EzeDev98/internal-auth-server).
+This server owns the ledger. It checks every synced transfer's signature, rejects anything it has already seen, locks both wallets, and writes a matching debit and credit. Identity, sign-in and password reset are delegated to [internal-auth-server](https://github.com/EzeDev98/internal-auth-server). The client app is [sync-point-client](https://github.com/EzeDev98/sync-point-client). The client app is [sync-point-client](https://github.com/EzeDev98/sync-point-client).
 
 ## The Problem
 
