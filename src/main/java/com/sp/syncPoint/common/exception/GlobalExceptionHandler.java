@@ -1,6 +1,7 @@
 package com.sp.syncPoint.common.exception;
 
 import jakarta.persistence.EntityNotFoundException;
+import lombok.extern.slf4j.Slf4j;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.dao.DataAccessException;
@@ -15,10 +16,9 @@ import java.util.Map;
 import java.util.UUID;
 
 /** Maps application exceptions to consistent API error responses. */
+@Slf4j
 @RestControllerAdvice
 public class GlobalExceptionHandler {
-
-    private static final Logger log = LoggerFactory.getLogger(GlobalExceptionHandler.class);
 
     private static final Map<Class<? extends RuntimeException>, HttpStatus> SIMPLE_STATUS_MAPPINGS = Map.ofEntries(
             Map.entry(AccountNotVerifiedException.class, HttpStatus.FORBIDDEN),
